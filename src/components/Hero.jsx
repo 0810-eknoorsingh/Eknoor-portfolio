@@ -205,7 +205,7 @@ export default function Hero() {
                 Get In Touch
               </motion.span>
             </MagneticBtn>
-            <MagneticBtn href="/assets/Eknoor_Singh_Full_Stack_Developer.pdf" download="Eknoor_Singh_Resume.pdf">
+            <MagneticBtn href="/assets/Eknoor_Singh_Resume_Full_Stack_Developer.pdf" download="Eknoor_Singh_Resume.pdf">
               <motion.span
                 whileHover={{ boxShadow:`0 8px 28px rgba(0,255,136,0.28)`, scale:1.04, borderColor:T.green }}
                 transition={{ duration: 0.25 }}
